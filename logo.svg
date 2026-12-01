@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 504 504" role="img" aria-label="모해">
+  <!-- 앱 아이콘 격자 (scripts/make-grid-icon.py: 칸 220, 사이 64, 모서리 64) -->
+  <rect x="0" y="0" width="220" height="220" rx="64" fill="#E9EDF3" />
+  <rect x="284" y="0" width="220" height="220" rx="64" fill="#B48CFF" />
+  <circle cx="110" cy="394" r="110" fill="#309EFF" />
+  <rect x="284" y="284" width="220" height="220" rx="64" fill="#FF7A6B" />
+</svg>

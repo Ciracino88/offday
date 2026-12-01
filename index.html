@@ -4,20 +4,77 @@
   <meta charset="utf-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1" />
   <title>모해</title>
+  <meta name="description" content="교대 근무 친구와 근무표를 공유하고, 같이 쉬는 날 약속을 잡는 달력 앱" />
+  <link rel="icon" href="logo.svg" type="image/svg+xml" />
+  <link rel="icon" href="favicon-32.png" type="image/png" sizes="32x32" />
+  <link rel="apple-touch-icon" href="apple-touch-icon.png" />
   <link rel="stylesheet" href="style.css" />
+  <script>document.documentElement.classList.add('js');</script>
 </head>
 <body>
-<main>
-  <h1>모해</h1>
-  <p class="meta">동료들과 근무표를 공유하고, 같이 쉬는 날을 쉽게 찾아보세요.</p>
+<header class="site">
+  <div class="site-inner">
+    <a class="brand" href="index.html"><img src="logo.svg" alt="" width="22" height="22" /><span>모해</span></a>
+    <button class="burger" type="button" aria-label="메뉴" aria-expanded="false" aria-controls="site-nav"><i></i><i></i><i></i></button>
+    <nav id="site-nav" aria-label="주 메뉴">
+      <a href="privacy.html" aria-label="개인정보 처리방침"><span data-ko="개인정보 처리방침">Privacy</span></a>
+      <a href="terms.html" aria-label="이용약관"><span data-ko="이용약관">Terms</span></a>
+      <a href="delete-account.html" aria-label="계정 삭제"><span data-ko="계정 삭제">Account</span></a>
+    </nav>
+  </div>
+</header>
 
-  <ul>
-    <li><a href="privacy.html">개인정보 처리방침</a></li>
-    <li><a href="terms.html">이용약관</a></li>
-    <li><a href="delete-account.html">계정 삭제 안내</a></li>
-  </ul>
+<main class="doc">
+  <div class="doc-head">
+    <h1>모해</h1>
+    <p class="lede">교대 근무 친구와 근무표를 공유하고, 같이 쉬는 날 약속을 잡아요.</p>
+  </div>
 
-  <p>문의: <a href="mailto:ciracino88@gmail.com">ciracino88@gmail.com</a></p>
+  <div class="cards">
+    <a class="card" href="privacy.html">
+      <strong>개인정보 처리방침</strong>
+      <span>처리하는 정보와 보유 기간, 이용자의 권리</span>
+    </a>
+    <a class="card" href="terms.html">
+      <strong>이용약관</strong>
+      <span>서비스 이용 조건과 운영자·이용자의 권리와 의무</span>
+    </a>
+    <a class="card" href="delete-account.html">
+      <strong>계정 삭제</strong>
+      <span>앱이나 이메일로 계정과 데이터를 지우는 방법</span>
+    </a>
+  </div>
 </main>
+
+<footer class="site">
+  <div class="site-inner footer-inner">
+    <div class="footer-brand">
+      <a class="brand" href="index.html"><img src="logo.svg" alt="" width="22" height="22" /><span>모해</span></a>
+      <p>교대 근무 친구와 근무표를 공유하고, 같이 쉬는 날 약속을 잡는 달력 앱</p>
+    </div>
+    <dl class="footer-info">
+      <dt>운영</dt><dd>개인 개발자</dd>
+      <dt>문의</dt><dd><a href="mailto:ciracino88@gmail.com">ciracino88@gmail.com</a></dd>
+      <dt>개인정보 보호책임자</dt><dd>모해 운영자</dd>
+    </dl>
+    <nav class="footer-links" aria-label="정책">
+      <a href="privacy.html"><strong>개인정보 처리방침</strong></a>
+      <a href="terms.html">이용약관</a>
+      <a href="delete-account.html">계정 삭제</a>
+    </nav>
+    <p class="copyright">© 2026 모해</p>
+  </div>
+</footer>
+<script>
+  // 좁은 화면에서 메뉴 열고 닫기
+  (function () {
+    var top = document.querySelector('header.site');
+    var burger = top.querySelector('.burger');
+    burger.addEventListener('click', function () {
+      var open = top.classList.toggle('open');
+      burger.setAttribute('aria-expanded', open ? 'true' : 'false');
+    });
+  })();
+</script>
 </body>
 </html>
